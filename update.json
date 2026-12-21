@@ -1,9 +1,10 @@
 {
-  "latest_version": "2.1.0",
+  "latest_version": "2.2.0",
   "download_urls": {
-    "armeabi-v7a": "https://github.com/M0SAD67/CinMax/releases/download/V2.1.0/CineMax-v7a-release.apk",
-    "arm64-v8a": "https://github.com/M0SAD67/CinMax/releases/download/V2.1.0/CineMax-v8a-release.apk",
-    "universal": "https://github.com/M0SAD67/CinMax/releases/download/V2.1.0/CineMax-v2.1.0.apk"  },
-  "release_notes": "🚀 What's New in CineMax v2.1.0:\n\n🎬 Upgraded Video Player & HDR:\n- Smoother playback with HDR support, video color adjustments, precision subtitle sync, and uninterrupted subtitles during rotation.\n\n📱 Floating Mini-Player & Smooth Rotation:\n- Swipe down to minimize, pinch to resize with saved size memory, expand smoothly to fullscreen, and rotate between Portrait and Landscape without lag.\n\n🎨 Cleaner Player Controls:\n- Added Next/Previous Episode & cancel switching in Portrait mode, frameless bottom controls, and a redesigned time & rotate bar.\n\n📥 Overhauled Download Manager:\n- More reliable video, batch episode, and manga downloads with clearer error messages and smoother offline playback.\n\n📚 Expanded Manga & Streaming Sources:\n- New manga sources and genre browsing, more reliable streaming links, and real-time network usage tracking.",
+    "armeabi-v7a": "https://github.com/M0SAD67/CinMax/releases/download/V2.2.0/CineMax-v7a-release.apk",
+    "arm64-v8a": "https://github.com/M0SAD67/CinMax/releases/download/V2.2.0/CineMax-v8a-release.apk",
+    "universal": "https://github.com/M0SAD67/CinMax/releases/download/V2.2.0/CineMax-v2.2.0.apk"
+  },
+  "release_notes": "🚀 What's New in CineMax v2.2.0:\n\n🤖 All-New Smart CineBot AI:\n- Live web & library search with fast progressive results, personalized recommendations, direct tap-to-watch cards, and Reply-to-Card quality & subtitle inspection.\n\n💬Ai Chat & Effects:\n- Curved chat bubbles, smooth send animations, swipe-to-reply, floating action menus, edit & multi-select, particle vaporize delete with Undo, live search status, and a live cooldown timer bar.\n\n🛡️ Kids Mode & Parental Controls:\n- Safe Kids Mode with parental lock, viewing time limits, and automatic content filtering.\n\n🎧 Multi-Audio & Player Upgrades:\n- Floating audio variant switcher on Details, improved audio track menu, smoother quality selection, and enhanced native ExoPlayer stability.\n\n🎨 Glass UI Polish & Faster Performance:\n- Refined floating hubs with seasonal glass touches, expanded 3D golden icons, full 9-language support, instant cached details, and more reliable HLS downloads.",
   "force_update": true
 }

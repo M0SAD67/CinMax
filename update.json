@@ -1,10 +1,10 @@
 {
-  "latest_version": "2.2.0",
+  "latest_version": "2.2.2",
   "download_urls": {
-    "armeabi-v7a": "https://github.com/M0SAD67/CinMax/releases/download/V2.2.0/CineMax-v7a-release.apk",
-    "arm64-v8a": "https://github.com/M0SAD67/CinMax/releases/download/V2.2.0/CineMax-v8a-release.apk",
-    "universal": "https://github.com/M0SAD67/CinMax/releases/download/V2.2.0/CineMax-v2.2.0.apk"
+    "armeabi-v7a": "https://github.com/M0SAD67/CinMax/releases/download/V2.2.2/CineMax-v7a-release.apk",
+    "arm64-v8a": "https://github.com/M0SAD67/CinMax/releases/download/V2.2.2/CineMax-v8a-release.apk",
+    "universal": "https://github.com/M0SAD67/CinMax/releases/download/V2.2.2/CineMax-v2.2.2.apk"
   },
-  "release_notes": "🚀 What's New in CineMax v2.2.0:\n\n🤖 All-New Smart CineBot AI:\n- Live web & library search with fast progressive results, personalized recommendations, direct tap-to-watch cards, and Reply-to-Card quality & subtitle inspection.\n\n💬Ai Chat & Effects:\n- Curved chat bubbles, smooth send animations, swipe-to-reply, floating action menus, edit & multi-select, particle vaporize delete with Undo, live search status, and a live cooldown timer bar.\n\n🛡️ Kids Mode & Parental Controls:\n- Safe Kids Mode with parental lock, viewing time limits, and automatic content filtering.\n\n🎧 Multi-Audio & Player Upgrades:\n- Floating audio variant switcher on Details, improved audio track menu, smoother quality selection, and enhanced native ExoPlayer stability.\n\n🎨 Glass UI Polish & Faster Performance:\n- Refined floating hubs with seasonal glass touches, expanded 3D golden icons, full 9-language support, instant cached details, and more reliable HLS downloads.",
+  "release_notes": "🚀 What's New in CineMax v2.2.2:\n\n🔧 Server & Playback Fixes:\n- Fixed broken streaming links, improved server stability, and enhanced episode loading & search accuracy for smoother playback.\n\n🌍 Restored & Expanded Content:\n- Repaired and upgraded anime, cartoon, drama, and movie feeds with better episode & season organization.\n\n✨ Quick Preview & Manga Upgrades:\n- Fixed Manga story, genres & status in Quick Preview, resolved direct chapter opening, and upgraded Episodes/Chapters & See More buttons with new colors and 3D icons.\n\n🎥 Trailer Controls & UI Polish:\n- Added Play/Pause controls for Details backdrop trailers, refined home carousels, and polished button layouts on smaller screens.\n\n📡 Redesigned Floating Network Monitor:\n- Cleaner bubble layout with a new curved resize handle for effortless speed tracking.",
   "force_update": true
 }
